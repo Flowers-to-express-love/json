@@ -1,0 +1,14 @@
+{
+   "components":[
+        {
+            "x": 600,
+            "y": 0,
+            "width": 200,
+            "height": 240,
+            "type": "news",
+            "header_text": "News Title",
+            "subtitle_text": "Subtitle Text",
+            "body_text": "This is the body of the news article. It provides detailed information about the event."
+        }
+    ]
+}
