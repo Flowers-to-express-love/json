@@ -1,0 +1,14 @@
+{
+   "components":[
+        {
+            "x": 0,
+            "y": 240,
+            "type": "time_wifi",
+            "time_text": "10:24",
+            "wifi_signal_level": 3,
+            "is_connected": 1,
+            "is_ap_mode": 0,
+            "ssid": "HomeWiFi-5G"
+        }
+    ]
+}
